@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Fredelyn T. Penedilla</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .resume-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 60px; align-items: start; }
+    .resume-sidebar { position: sticky; top: 100px; }
+    .resume-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .resume-box h3 { font-size: 1rem; margin-bottom: 16px; color: var(--cream); }
+    .contact-row { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; font-size: 0.84rem; }
+    .contact-icon { font-size: 1rem; margin-top: 2px; }
+    .contact-label { font-family: 'DM Mono', monospace; font-size: 0.6rem; letter-spacing: 0.12em; color: var(--gold); }
+    .contact-value { color: var(--text); }
+    .resume-content .resume-section { margin-bottom: 56px; }
+    .resume-content .resume-section h2 {
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .exp-item { margin-bottom: 36px; padding-bottom: 36px; border-bottom: 1px solid var(--border); }
+    .exp-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; flex-wrap: wrap; gap: 8px; }
+    .exp-title { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--cream); }
+    .exp-date { font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.12em; color: var(--gold); white-space: nowrap; }
+    .exp-company { font-size: 0.82rem; color: var(--gold); margin-bottom: 12px; }
+    .exp-desc { font-size: 0.84rem; color: var(--muted); line-height: 1.8; }
+    .exp-desc li { margin-bottom: 6px; list-style: disc; margin-left: 18px; }
+    .lang-item { margin-bottom: 16px; }
+    .lang-header { display: flex; justify-content: space-between; font-size: 0.84rem; margin-bottom: 6px; }
+    @media(max-width:768px) { .resume-grid { grid-template-columns:1fr; } .resume-sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Fredelyn <span>T.P.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="MyFriends.html">MyFriends</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="MyFamily.html">MyFamily</a></li>
+      <li><a href="Music.html">Music</a></li>
+      <li><a href="resume.html" class="active">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-menu-mobile" id="mobileMenu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a>
+    <a href="skills.html">Skills</a><a href="MyFriends.html">MyFriends</a><a href="hobbies.html">Hobbies</a>
+    <a href="MyFamily.html">MyFamily</a><a href="Music.html">Music</a>
+    <a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page">
+    <div class="container">
+      <div class="page-hero" data-title="CV">
+        <p class="section-label">Curriculum Vitae</p>
+        <h1>My <em style="font-style:italic; color:var(--gold);">Resume</em></h1>
+        <p>A complete overview of my education, experience, and qualifications.</p>
+      </div>
+
+      <section class="section">
+        <div style="display:flex; justify-content:flex-end; margin-bottom:36px;">
+          
+        </div>
+
+        <div class="resume-grid">
+
+          
+          <div class="resume-sidebar fade-in">
+            
+            <div class="resume-box" style="text-align:center;">
+              <div style="width:80px;height:80px;border-radius:50%;background:var(--bg2);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 16px;"><img src="imahe/f5.jpg" alt=""></div>
+              <h3 style="margin-bottom:4px;">Fredelyn T. Penedilla</h3>
+              <p class="mono" style="color:var(--gold);">Web Design Student</p>
+            </div>
+
+            
+            <div class="resume-box">
+              <h3>Contact</h3>
+              <div class="contact-row">
+                <span class="contact-icon">📧</span>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value">fredelyn.penedilla@email.com</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Philippines</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">🔗</span>
+                <div>
+                  <div class="contact-label">Portfolio</div>
+                  <div class="contact-value">fredelyn.github.io</div>
+                </div>
+              </div>
+            </div>
+
+            
+            <div class="resume-box">
+              <h3>Core Skills</h3>
+              <div class="lang-item">
+                <div class="lang-header"><span>HTML5</span><span class="mono">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" style="width:90%;"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-header"><span>CSS3</span><span class="mono">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" style="width:85%;"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-header"><span>UI/UX Design</span><span class="mono">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" style="width:80%;"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-header"><span>JavaScript</span><span class="mono">65%</span></div>
+                <div class="skill-bar"><div class="skill-fill" style="width:65%;"></div></div>
+              </div>
+            </div>
+
+            
+            <div class="resume-box">
+              <h3>Languages</h3>
+              <div class="contact-row"><span>🇵🇭</span><div><div class="contact-label">Filipino</div><div class="contact-value">Native</div></div></div>
+              <div class="contact-row"><span>🇬🇧</span><div><div class="contact-label">English</div><div class="contact-value">Proficient</div></div></div>
+            </div>
+          </div>
+
+          
+          <div class="resume-content fade-up">
+
+            
+            <div class="resume-section">
+              <h2>🧑 Professional Summary</h2>
+              <p style="font-size:0.9rem; line-height:1.9; color:var(--text);">
+                Motivated and creative Associate in Computer Technology student with a strong foundation in HTML, CSS, and web design principles. 
+                Passionate about building visually compelling and fully responsive websites. Committed to continuous learning and delivering 
+                quality work that combines technical precision with creative thinking. Seeking opportunities to grow and contribute in a 
+                professional web development environment.
+              </p>
+            </div>
+
+            
+            <div class="resume-section">
+              <h2>🎓 Education</h2>
+              <div class="exp-item">
+                <div class="exp-header">
+                  <span class="exp-title">Associate in Computer Technology</span>
+                  <span class="exp-date">2025 – Present</span>
+                </div>
+                <div class="exp-company">Clark College of Sciend and Technology · Philippines</div>
+                <ul class="exp-desc">
+                  <li>Specialization in Web Design and Development</li>
+                  
+                  <li>Active listener in IT Department events and competitions</li>
+                </ul>
+              </div>
+              <div class="exp-item">
+                <div class="exp-header">
+                  <span class="exp-title">Senior High School — TVL Track</span>
+                  <span class="exp-date">2023 – 2025</span>
+                </div>
+                <div class="exp-company">Senior High School · Philippines</div>
+                <ul class="exp-desc">
+                  <li>Graduated with honors in the Technical Vocational and Livelihood (TVL) Strand</li>
+                  
+                </ul>
+              </div>
+            </div>
+
+            
+            
+
+            
+            
+
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <span class="footer-copy">© 2025 Fredelyn T. Penedilla. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a>
+      </div>
+    </footer>
+  </div>
+
+  
+</body>
+</html>

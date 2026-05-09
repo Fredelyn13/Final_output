@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Fredelyn T. Penedilla</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .gallery-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--surface);
+      font-size: 2.5rem;
+    }
+    .gallery-placeholder p {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .filter-bar {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+    .filter-btn {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 8px 20px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      border-radius: 20px;
+      transition: all 0.3s;
+    }
+    .filter-btn.active,
+    .filter-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Fredelyn <span>T.P.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="MyFriends.html">MyFriends</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="MyFamily.html">MyFamily</a></li>
+      <li><a href="Music.html">Music</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-menu-mobile" id="mobileMenu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a>
+    <a href="skills.html">Skills</a><a href="MyFriends.html">MyFriends</a><a href="hobbies.html">Hobbies</a>
+    <a href="MyFamily.html">MyFamily</a><a href="Music.html">Music</a>
+    <a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page">
+    <div class="container">
+      <div class="page-hero" data-title="Gallery">
+        <p class="section-label">My Gallery</p>
+        <h1>Life Through <em style="font-style:italic; color:var(--gold);">My Lens</em></h1>
+        <p>A visual journey of personal moments, school activities, achievements, and memories.</p>
+      </div>
+
+      <section class="section">
+        
+        <div class="filter-bar">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Portraits</button>
+          <button class="filter-btn">School</button>
+          <button class="filter-btn">Hobbies</button>
+          <button class="filter-btn">Achievements</button>
+        </div>
+
+        
+        <div class="gallery-grid">
+
+          <div class="gallery-item fade-up">
+            <div class="gallery-placeholder">📸<p>Portrait Photo</p><img src="imahe/f7.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>My Portrait</h4>
+              <p>A reflection of who I am — confident, creative, and driven.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-1">
+            <div class="gallery-placeholder">🎓<p>Graduation Day</p><img src="imahe/f4.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Senior High Graduation</h4>
+              <p>One milestone down, many more to go. Class of 2022.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-2">
+            <div class="gallery-placeholder">💻<p>Coding Session</p><img src="imahe/ff1.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Late Night Coding</h4>
+              <p>Building my first complete website — countless cups of coffee included.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-1">
+            <div class="gallery-placeholder">🏫<p>School Activity</p><img src="imahe/ff2.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Campus Life</h4>
+              <p>Group project presentation at the IT Department showcase.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-2">
+            <div class="gallery-placeholder">🎨<p>Creative Project</p><img src="imahe/ff3.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>NSTP 2 IMMERSION</h4>
+              <p>Participating in Community Immersion</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-3">
+            <div class="gallery-placeholder">🏆<p>Boy's Outing</p><img src="imahe/f2.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Quality time with idiots</h4>
+              <p>A session with the bastards</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <div class="gallery-placeholder">🌿<p>Studiio Session</p><img src="imahe/f3.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Weekend Getaway</h4>
+              <p>Finding inspiration in music — creativity blooms everywhere.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-1">
+            <div class="gallery-placeholder">👥<p>Our Circles</p><img src="imahe/f1.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Our Awesome Circle</h4>
+              <p>Doing nothing but shenanigans</p>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up delay-2">
+            <div class="gallery-placeholder">📚<p>Christening</p><img src="imahe/f8.jpg" alt=""></div>
+            <div class="gallery-caption">
+              <h4>Christening</h4>
+              <p>Attending a christening for my niece.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <span class="footer-copy">© 2025 Fredelyn T. Penedilla. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </div>
+    </footer>
+  </div>
+
+  
+</body>
+</html>

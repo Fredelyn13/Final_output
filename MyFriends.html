@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Fredelyn T. Penedilla</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: border-color 0.35s, transform 0.35s;
+    }
+    .project-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-6px);
+    }
+    .project-thumb {
+      aspect-ratio: 16/9;
+      background: var(--bg2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .project-number {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      background: rgba(12,12,10,0.8);
+      padding: 4px 10px;
+      border: 1px solid var(--gold);
+      border-radius: 20px;
+    }
+    .project-body { padding: 28px; }
+    .project-body h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .project-body p  { font-size: 0.83rem; color: var(--muted); margin-bottom: 20px; line-height: 1.7; }
+    .project-links { display: flex; gap: 12px; }
+    .project-link {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 8px 18px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 20px;
+      transition: all 0.3s;
+    }
+    .project-link:hover { border-color: var(--gold); color: var(--gold); }
+    .project-link.primary { border-color: var(--gold); color: var(--gold); }
+    .project-link.primary:hover { background: var(--gold); color: var(--bg); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Fredelyn <span>T.P.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="MyFriends.html" class="active">MyFriends</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="MyFamily.html">MyFamily</a></li>
+      <li><a href="Music.html">Music</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-menu-mobile" id="mobileMenu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a>
+    <a href="skills.html">Skills</a><a href="MyFriends.html">MyFriends</a><a href="hobbies.html">Hobbies</a>
+    <a href="achievements.html">Achievements</a><a href="Music.html">Music</a>
+    <a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+  </div>
+
+  <div class="page">
+    <div class="container">
+      <div class="page-hero" data-title="MyFriends">
+        <p class="section-label">My Friends</p>
+        <h1>My &amp; <em style="font-style:italic; color:var(--gold);">Friends</em></h1>
+        <p>Friends are one of the most important parts of my life. They make my days fun, exciting, and memorable. True friends support us during difficult times and celebrate with us during happy moments.</p>
+      </div>
+
+      <section class="section">
+        <div class="grid-3">
+
+          <div class="project-card fade-up">
+            <p><img src="imahe/unggoy.jpg" alt=""></p>
+            <div class="project-body">
+              <div class="tags" style="margin-bottom:12px; margin-top:0;">
+                <h3>Jhonrey O. Ariba <p>A.K.A (Pares/Unggoy)</p> </h3>
+              <p>Maasahan pero Tanga</p>           
+              </div> 
+            </div>
+          </div>
+
+          <div class="project-card fade-up">
+            <p><img src="imahe/unggoy3.jpg" alt=""></p>
+            <div class="project-body">
+              <div class="tags" style="margin-bottom:12px; margin-top:0;">
+                <h3>Cj Gonzales <p>A.K.A (Jheebang)</p> </h3>
+              <p>Parehas kay Jhonrey</p>           
+              </div>              
+            </div>
+          </div>
+
+          
+
+          <div class="project-card fade-up delay-1">
+            <p><img src="imahe/unggoy2.jpg" alt=""></p>
+            <br>
+              <h3>Derick Delos Reyes <p>A.K.A (Deydey)</p></h3>
+            
+              <br>
+              
+              <p>Mabangis pero mapagmahal at maintindihin</p>
+              <div class="project-links">
+                
+              </div>
+            </div>
+          </div>
+
+         
+
+          
+        </div>
+
+        
+        <div style="text-align:center; margin-top:80px; padding:60px; background:var(--surface); border:1px solid var(--border); border-radius:4px;">
+          <p class="mono" style="margin-bottom:16px;">Open to Opportunities</p>
+          <h2 style="font-size:2rem; margin-bottom:12px;">Have a Project in <em style="font-style:italic; color:var(--gold);">Mind?</em></h2>
+          <p style="color:var(--muted); font-size:0.88rem; max-width:420px; margin:0 auto 32px;">I'm always excited to work on new and challenging projects. Let's build something great together.</p>
+          <a href="contact.html" class="btn btn-solid">Start a Conversation →</a>
+        </div>
+
+        
+      </section>
+    </div>
+
+    <footer>
+      <span class="footer-copy">© 2025 Fredelyn T. Penedilla. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a>
+      </div>
+    </footer>
+  </div>
+
+  
+</body>
+</html>
